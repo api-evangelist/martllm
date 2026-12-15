@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-MartLLM is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://martllm.com
+MartLLM operates a marketplace for cheap large language model, image, video and audio APIs, offering OpenAI and Anthropic compatible endpoints. Users obtain a single API key to access a variety of models from multiple providers, with pay‑per‑use pricing and no charge for failed requests. The platform emphasizes rapid onboarding, transparent pricing, and a credit system that never expires, targeting developers seeking affordable AI inference across text, vision and audio domains.
+
+**Areas:** API marketplace · LLM · text-to-video · image-to-video · audio · video · developers · creators
+
+## MartLLM on APIs.io
+
+Everything profiled for MartLLM is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/martllm/](https://apis.io/providers/martllm/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [MartLLM API](https://apis.io/apis/martllm/martllm-api-2/) — Marketplace API for text, image, video, audio models compatible with OpenAI and Anthropic.
+- [MartLLM API](https://apis.io/apis/martllm/martllm-api/) — MartLLM API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-15); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1ModelsKlingKling40ReferenceToVideoResponse](https://apis.io/schemas/martllm/martllm-get-v1-models-kling-kling40-reference-to-video-response/)
+- [GetV1ModelsSandAiMagi2ReferenceToVideoResponse](https://apis.io/schemas/martllm/martllm-get-v1-models-sand-ai-magi2-reference-to-video-response/)
+- [GetV1ModelsViduViduQ4ReferenceToVideoResponse](https://apis.io/schemas/martllm/martllm-get-v1-models-vidu-vidu-q4-reference-to-video-response/)
+- [GetV1VideoGenerationsJobidResponse](https://apis.io/schemas/martllm/martllm-get-v1-video-generations-jobid-response/)
+- [PostPhotoJpgRequest](https://apis.io/schemas/martllm/martllm-post-photo-jpg-request/)
+- [PostV1VideoGenerationsRequest](https://apis.io/schemas/martllm/martllm-post-v1-video-generations-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Martllm Context](https://apis.io/jsonld/martllm/martllm-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [MartLLM API Rules](https://apis.io/rules/martllm/martllm-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [MartLLM Domain Security](https://apis.io/security/martllm/martllm-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://martllm.com)
+- [Documentation](https://martllm.com/openapi.json)
+- [Getting started](https://martllm.com/docs/quickstart)
+- [API reference](https://martllm.com/docs/changelog)
+- [Pricing](https://martllm.com/llm-api-pricing)
+- [Terms of service](https://martllm.com/terms)
+- [Privacy policy](https://martllm.com/privacy)
+- [Status](https://martllm.com/status)
+
+## API Evangelist rating
+
+**Kin Score 52.2** — developing · rubric 0.30.0 · scored 2026-12-15
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 36.2 |
+
+**Agent readiness 34.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/martllm/](https://apis.io/providers/martllm/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MartLLM: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/martllm/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
