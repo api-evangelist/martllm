@@ -1,0 +1,28 @@
+aid: martllm
+name: MartLLM
+description: 'MartLLM is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/martllm/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-15'
+modified: '2026-12-15'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://martllm.com
+- type: Documentation
+  url: https://martllm.com/openapi.json
+x-submission-notes: 'AI model relay/reseller: ''cheap LLM, image, video and audio API marketplace'' in
+  OpenAI + Anthropic formats -- Kin 12-15: list it.'
+x-submission-probe: root 200; invented 404; openapi 200; llms 200
