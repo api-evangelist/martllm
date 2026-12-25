@@ -122,6 +122,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Terms of service](https://martllm.com/terms)
 - [Privacy policy](https://martllm.com/privacy)
 - [Status](https://martllm.com/status)
+- [MCP server docs](https://martllm.com/docs/mcp)
+- [MCP endpoint](https://api.martllm.com/mcp/public) (keyless, read-only: `get_model`, `list_models`, `quote`)
 
 ## API Evangelist rating
 
@@ -143,7 +145,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | served — keyless read-only server at https://api.martllm.com/mcp/public, tools `get_model`, `list_models`, `quote` (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -154,7 +156,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | served — the `quote` tool prices one exact request and charges nothing; `tools/list` needs no key |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
